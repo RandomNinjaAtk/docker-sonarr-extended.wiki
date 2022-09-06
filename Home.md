@@ -15,11 +15,11 @@ If your already using Linuxserver.io Sonarr container (develop tag), you can sim
 
 ### Scripts:
 
-This project has 5 main scripts that provide additional features and quality of life improvements:
+This project has 6 main scripts that provide additional features and quality of life improvements:
 
 * [AutoConfig.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/AutoConfig.bash)
-* [Recyclarr.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/Recyclarr.bash)
 * [DailySeriesEpisodeTrimmer.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/DailySeriesEpisodeTrimmer.bash)
 * [Extras.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/Extras.bash)
-* [QueueCleaner.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/QueueCleaner.bash)
 * [PlexNotify.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/PlexNotify.bash)
+* [QueueCleaner.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/QueueCleaner.bash)
+* [Recyclarr.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/Recyclarr.bash)
