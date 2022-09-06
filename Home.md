@@ -18,6 +18,7 @@ If your already using Linuxserver.io Sonarr container (develop tag), you can sim
 This project has 6 main scripts that provide additional features and quality of life improvements:
 
 * [AutoConfig.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/AutoConfig.bash)
+* [AutoExtras.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/AutoExtras.bash)
 * [DailySeriesEpisodeTrimmer.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/DailySeriesEpisodeTrimmer.bash)
 * [Extras.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/Extras.bash)
 * [PlexNotify.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/PlexNotify.bash)
