@@ -2,7 +2,7 @@
 /config/extended/scripts/DailySeriesEpisodeTrimmer.bash
 
 ### Schedule
-Triggered when Sonarr imports a download, using the Sonarr connect "custom scripts" feature. The DailySeriesEpisodeTrimmer.bash script will also trigger this script after it completes processing Extras for a Series.
+Triggered when Sonarr imports a download, using the Sonarr connect "custom scripts" feature.
 
 ### Log File Location
 /config/logs/DailySeriesEpisodeTrimmer.txt (Viewable from within Sonarr Web Interface, under "System" -> "Log Files")
