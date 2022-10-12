@@ -8,5 +8,5 @@ Triggered when Sonarr imports a download, using the Sonarr connect "custom scrip
 /config/logs/PlexNotify.txt (Viewable from within Sonarr Web Interface, under "System" -> "Log Files")
 
 ### Purpose:
-To notify Plex to scan the the imported Movie folder instead of the entire library, this greatly speeds up scanning by using a targeted scan.
+To notify Plex to scan the the imported TV Series folder instead of the entire library, this greatly speeds up scanning by using a targeted scan.
 
