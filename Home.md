@@ -24,3 +24,4 @@ This project has 6 main scripts that provide additional features and quality of 
 * [PlexNotify.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/PlexNotify.bash)
 * [QueueCleaner.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/QueueCleaner.bash)
 * [Recyclarr.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/Recyclarr.bash)
+* [Youtube-Series-Downloader.bash](https://github.com/RandomNinjaAtk/docker-Sonarr-extended/wiki/Youtube-Series-Downloader.bash)
